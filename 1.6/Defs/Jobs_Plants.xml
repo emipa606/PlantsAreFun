@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <JobDef>
+    <defName>TalkToPlants</defName>
+    <driverClass>PlantsAreFun.JobDriver_TalkToPlants</driverClass>
+    <reportString>talking to plants.</reportString>
+    <joyDuration>1000</joyDuration>
+    <joyKind>Meditative</joyKind>
+    <isCrawlingIfDowned>false</isCrawlingIfDowned>
+  </JobDef>
+  <JoyGiverDef>
+    <defName>TalkToPlants</defName>
+    <giverClass>PlantsAreFun.JoyGiver_TalkToPlants</giverClass>
+    <baseChance>1</baseChance>
+    <jobDef>TalkToPlants</jobDef>
+    <joyKind>Meditative</joyKind>
+  </JoyGiverDef>
+</Defs>
