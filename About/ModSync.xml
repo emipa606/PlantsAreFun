@@ -2,7 +2,7 @@
 <ModSyncNinjaData>
   <ID>cb259f44-2892-4179-b52f-06a88fb03918</ID>
   <ModName>Plants Are Fun</ModName>
-  <Version>1.6.0</Version>
+  <Version>1.7.0</Version>
   <SaveBreaking>False</SaveBreaking>
   <Host name="Github">
     <Owner>emipa606</Owner>
@@ -12,7 +12,3 @@
     <Branch>master</Branch>
   </Host>
 </ModSyncNinjaData>
-
-
-
-

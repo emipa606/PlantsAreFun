@@ -9,6 +9,7 @@ namespace PlantsAreFun;
 public class JoyGiver_TalkToPlants : JoyGiver
 {
     private static readonly Dictionary<int, int> LastChosenPlantByPawn = new();
+
     public override Job TryGiveJob(Pawn pawn)
     {
         if (pawn.Map == null)
@@ -33,7 +34,7 @@ public class JoyGiver_TalkToPlants : JoyGiver
         return JobMaker.MakeJob(def.jobDef, chosenPlant);
     }
 
-    public static bool IsValidPlantForJoy(Plant plant, Pawn pawn)
+    private static bool IsValidPlantForJoy(Plant plant, Pawn pawn)
     {
         if (plant is not { Spawned: true } || plant.Destroyed)
         {
@@ -68,12 +69,7 @@ public class JoyGiver_TalkToPlants : JoyGiver
             return false;
         }
 
-        if (!plant.sown)
-        {
-            return true;
-        }
-
-        return SatisfiesPlantLineRules(plant, new Dictionary<IntVec3, bool>(), new HashSet<IntVec3>());
+        return !plant.sown || SatisfiesPlantLineRules(plant, new Dictionary<IntVec3, bool>(), new HashSet<IntVec3>());
     }
 
 
@@ -151,16 +147,13 @@ public class JoyGiver_TalkToPlants : JoyGiver
         }
 
         var alternatives = plants.Where(plant => plant != null && plant.thingIDNumber != lastPlantId).ToList();
-        if (alternatives.Count > 0)
+        if (alternatives.Count <= 0)
         {
-            var alternative = GetClosestPlantByPath(pawn, alternatives);
-            if (alternative != null)
-            {
-                return alternative;
-            }
+            return GetClosestPlantByPath(pawn, plants);
         }
 
-        return GetClosestPlantByPath(pawn, plants);
+        var alternative = GetClosestPlantByPath(pawn, alternatives);
+        return alternative ?? GetClosestPlantByPath(pawn, plants);
     }
 
     private static Plant GetClosestPlantByPath(Pawn pawn, IList<Plant> plants)

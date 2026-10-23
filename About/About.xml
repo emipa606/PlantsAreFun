@@ -6,6 +6,7 @@
   <url>https://github.com/emipa606/PlantsAreFun</url>
   <supportedVersions>
     <li>1.6</li>
+    <li>1.7</li>
   </supportedVersions>
   <modDependencies />
   <loadAfter />
@@ -17,7 +18,8 @@ This adds a new recreation type, Talk to plants.
 Pawns will enjoy colony plants by caring for them at the same time. 
 There is no skill involved so all pawns can enjoy this activity, however if the pawn has a high plant skill the plant will be receive some extra care.
 
-Only colony planted non-trees that that grow by themselves or in a line (like a hedge) can be enjoyed. This also excludes plants in hydroponics.
+Only non-trees in growing zones or planters that that grow by themselves or in a line (like a hedge) can be enjoyed. This also excludes plants in hydroponics.
+There is no limit on the type of plant as long as they are not trees. 
 
 Enjoy the plants!
 
@@ -42,6 +44,8 @@ Since modding is just a hobby for me I expect no donations to keep modding. If y
 [*] Do not report errors by making a discussion-thread, I get no notification of that.
 [*] If you have the solution for a problem, please post it to the GitHub repository.
 [*] Use [url=https://github.com/RimSort/RimSort/releases/latest]RimSort[/url] to sort your mods
-[/list]</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.6.0</modVersion>
+[/list] 
+
+[url=https://steamcommunity.com/sharedfiles/filedetails/changelog/3781161160][img]https://img.shields.io/github/v/release/emipa606/PlantsAreFun?label=latest%20version&amp;style=plastic&amp;labelColor=0070cd&amp;color=white[/img][/url] | interaction, recreation</description>
+  <modVersion IgnoreIfNoMatchingField="True">1.7.0</modVersion>
 </ModMetaData>

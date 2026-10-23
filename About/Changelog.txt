@@ -1,4 +1,7 @@
 # Changelog for PlantsAreFun
 
+1.7.0 - Mod updated for 1.7 and passed autotests
+
+
 1.6.0 - First publish
 
